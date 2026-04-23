@@ -1,0 +1,224 @@
+/* Global */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f6f9;
+}
+
+/* Navbar */
+.navbar {
+  background: #1e40af;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-links a {
+  margin-left: 15px;
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* Home Page */
+.home-container {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.home-title {
+  font-size: 32px;
+  color: #1e3a8a;
+}
+
+.home-description {
+  font-size: 18px;
+  color: #333;
+  margin-top: 10px;
+}
+
+/* Form Page */
+.form-container {
+  width: 450px;
+  margin: 40px auto;
+}
+
+.form-box {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.form-box input,
+.form-box select,
+.form-box textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #999;
+}
+
+.form-box button {
+  width: 100%;
+  padding: 10px;
+  background: #1e40af;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.form-box button:hover {
+  background: #1e3a8a;
+}
+
+/* View Complaints */
+.view-container {
+  width: 600px;
+  margin: 30px auto;
+}
+
+.complaint-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  border-left: 6px solid #1e40af;
+}
+.complaint-card button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #1e40af;
+  color: white;
+}
+
+.complaint-card button:hover {
+  opacity: 0.8;
+}
+/* ---------- HOME PAGE STYLES ---------- */
+
+.home-container {
+  padding: 30px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+/* Banner */
+.banner {
+  background: linear-gradient(135deg, #4f46e5, #6d28d9);
+  color: white;
+  padding: 60px 20px;
+  border-radius: 15px;
+  margin-bottom: 40px;
+}
+
+.banner h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.banner p {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+.banner-buttons {
+  margin-top: 20px;
+}
+
+.btn {
+  padding: 12px 22px;
+  border-radius: 8px;
+  margin: 10px;
+  font-size: 16px;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.3s ease;
+}
+
+.primary {
+  background: white;
+  color: #4f46e5;
+  font-weight: bold;
+}
+
+.primary:hover {
+  background: #e0e0ff;
+}
+
+.secondary {
+  border: 2px solid white;
+  color: white;
+}
+
+.secondary:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Categories */
+.section-title {
+  margin-bottom: 20px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.categories {
+  display: grid;
+  gap: 20px;
+  padding: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.category-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: 0.25s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+}
+
+.category-card .icon {
+  font-size: 40px;
+}
+
+.category-card h3 {
+  margin-top: 10px;
+  color: #4f46e5;
+}
+
+.category-card p {
+  font-size: 14px;
+  color: #555;
+}
+.copy-btn {
+  margin-top: 5px;
+  padding: 6px 12px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.copy-btn:hover {
+  background-color: #45a049;
+}
